@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>جوانه سبز</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- صفحه شروع -->
+
+<section id="welcomeScreen" class="screen active">
+    <div class="welcome-card">
+        <div class="welcome-image">
+            <img src="pic/welcom.png" alt="تصویر جوانه سبز" class="welcome-img">
+        </div>
+
+        <h1>جوانه سبز</h1>
+
+        <p>سفری برای رشد، شناخت و آرامش بیشتر</p>
+
+        <button id="startBtn">شروع سفر</button>
+    </div>
+</section>
+
+
+<!-- صفحه خانه -->
+
+<section id="homeScreen" class="screen">
+
+<header>
+<h2>خانه</h2>
+</header>
+
+<div class="hero-card">
+
+<div class="hero-image"></div>
+
+<h3>به جوانه سبز خوش آمدی</h3>
+
+<p>
+از بین مراحل زیر یکی را انتخاب کن.
+</p>
+
+</div>
+
+
+<div id="stagesContainer" class="stages-grid">
+
+</div>
+
+</section>
+
+<!-- صفحه مرحله -->
+
+<section id="stageScreen" class="screen">
+
+<header class="topbar">
+
+<button id="backHome">
+⬅️
+</button>
+
+<h2 id="stageTitle">
+عنوان مرحله
+</h2>
+
+</header>
+
+<div class="content-card">
+
+<div class="stage-image"></div>
+
+<p id="stageText">
+
+متن مرحله
+
+</p>
+
+</div>
+
+<div class="question-card">
+
+<h3 id="stageQuestion">
+سوال
+</h3>
+
+<textarea
+id="noteInput"
+placeholder="اینجا بنویس..."
+></textarea>
+
+<button id="saveNote">
+ذخیره یادداشت
+</button>
+
+</div>
+
+</section>
+
+<!-- باغچه خاطرات -->
+
+<section id="gardenScreen" class="screen">
+
+<header class="topbar">
+
+<button id="backHome2">
+⬅️
+</button>
+
+<div class="garden-header">
+
+<div class="garden-icon">🌱</div>
+
+<div>
+
+<h2>باغچه خاطرات</h2>
+
+<p>
+جملات ارزشمندت اینجا نگهداری میشن
+</p>
+
+</div>
+
+</div>
+
+</header>
+
+<div id="gardenList">
+
+</div>
+
+</section>
+
+<!-- منو پایین -->
+
+<nav class="bottom-nav">
+
+<button id="navHome">
+خانه
+</button>
+
+<button id="navGarden">
+باغچه خاطرات
+</button>
+
+</nav>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
